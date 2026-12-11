@@ -1,0 +1,42 @@
+{
+  "title": "Recounting Metro Surge",
+  "description": "This five-part or six-part series examines the lasting impact of ICE raids on Minneapolis and its people.",
+  "parts": [
+    {
+      "id": "part-1",
+      "eyebrow": "Part 1",
+      "label": "Disappeared",
+      "href": "https://www.startribune.com/…"
+    },
+    {
+      "id": "part-2",
+      "eyebrow": "Part 2",
+      "label": "Catch and release",
+      "href": "https://www.startribune.com/…"
+    },
+    {
+      "id": "part-3",
+      "eyebrow": "Part 3",
+      "label": "Citizens",
+      "href": null
+    },
+    {
+      "id": "part-4",
+      "eyebrow": "Part 4",
+      "label": "Picking up the pieces",
+      "href": null
+    },
+    {
+      "id": "part-5",
+      "eyebrow": "Part 5",
+      "label": "Label tk",
+      "href": null
+    },
+    {
+      "id": "part-6",
+      "eyebrow": "Part 6",
+      "label": "Label tk",
+      "href": null
+    }
+  ]
+}
